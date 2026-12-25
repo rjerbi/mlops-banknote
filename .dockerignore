@@ -1,0 +1,8 @@
+venv/
+mlruns/
+mlflow.db
+.git/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.csv
